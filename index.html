@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<script>try{if(JSON.parse(localStorage.getItem("uf-theme-v1"))===true){document.documentElement.classList.add("dark");document.querySelector('meta[name=theme-color]').content="#101216"}}catch(e){}</script>
+<title>Urban Feat | Jeans reciclados dos en uno</title>
+<meta name="description" content="Jeans reciclados hechos a mano: dos jeans se unen en uno y la segunda tela le da la campana. Piezas únicas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -6 122 130'%3E%3Cpath fill='%23121110' d='M34 0H76L80 26Q76 44 74 58Q82 92 104 118H60Q58 86 57 58L55 44L53 58Q52 86 50 118H6Q28 92 36 58Q34 44 30 26Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="urban-dise%C3%B1o.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<filter id="uf-goo" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="b"/><feColorMatrix in="b" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 22 -10"/></filter>
+<filter id="uf-goo-o" color-interpolation-filters="sRGB" x="-25%" y="-120%" width="150%" height="340%"><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="b"/><feColorMatrix in="b" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 22 -10"/></filter>
+</defs></svg>
+
+<header class="hd">
+<a href="#tienda" class="bd" data-go="shop" aria-label="Urban Feat, inicio">
+<svg width="30" height="33" viewBox="-6 -6 122 130" aria-hidden="true"><path fill="currentColor" d="M34 0H76L80 26Q76 44 74 58Q82 92 104 118H60Q58 86 57 58L55 44L53 58Q52 86 50 118H6Q28 92 36 58Q34 44 30 26Z"/><path d="M34.9 11H76.3" stroke="var(--bg)" stroke-width="3.6" fill="none"/></svg>
+<span>URBAN FEAT</span></a>
+<nav class="nv" aria-label="Principal">
+<a href="#tienda" data-go="shop" aria-current="page">Tienda</a>
+<button class="dmb" data-theme aria-pressed="false" aria-label="Modo oscuro"><span class="well" aria-hidden="true"><i></i></span>Dark mode</button>
+<a href="#beneficios">Beneficios</a>
+<a href="#proceso">Cómo se hace</a>
+<a href="#carrito" data-go="cart">Carrito</a>
+</nav>
+<p class="tel">Pedidos <b data-tel-txt></b></p>
+<button class="burger" data-burger aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú"><span class="bl"><i></i><i></i><i></i></span></button>
+<button id="bag" class="lq" data-lq data-go="cart" aria-label="Ver el carrito">
+<span class="lq-t"><svg width="19" height="21" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8h16l1 16H3L4 8zM8 8V6a4 4 0 0 1 8 0v2"/></svg><span class="n" data-count>0</span></span></button>
+</header>
+
+<div class="scrim" data-scrim hidden></div>
+<div class="menu" id="menu" data-menu>
+<nav aria-label="Menú">
+<a href="#tienda" data-go="shop">Tienda</a>
+<button class="dmb" data-theme aria-pressed="false" aria-label="Modo oscuro"><span class="well" aria-hidden="true"><i></i></span>Dark mode</button>
+<a href="#beneficios">Beneficios</a>
+<a href="#proceso">Cómo se hace</a>
+<a href="#carrito" data-go="cart">Carrito <span class="n" data-count>0</span></a>
+</nav>
+<div class="mfoot">
+<a data-tel-link>Pedidos <b data-tel-txt></b></a>
+<a data-wa-link target="_blank" rel="noopener noreferrer">WhatsApp</a>
+<a data-ig-link target="_blank" rel="noopener noreferrer" hidden>Instagram</a>
+<a href="#admin" data-go="admin">Administrar</a>
+</div>
+</div>
+
+<main class="views" id="app">
+
+<!-- ============ TIENDA ============ -->
+<section class="view shop on" id="tienda" aria-label="Tienda">
+<div class="grid">
+<div class="left">
+<div class="head">
+<h1 class="ttl">Dos jeans,<br>una sola pieza.</h1>
+<p class="sub">Un jean se abre por la mitad y otro entra por debajo. Esa segunda tela es la que le da la campana. Cada pieza sale distinta.</p>
+<span class="sr" aria-live="polite" data-live></span>
+</div>
+<div class="stage" tabindex="0" role="region" aria-roledescription="carrusel" aria-label="Jeans disponibles. Usa las flechas o desliza">
+<div data-actors></div>
+<div class="stools">
+<button class="gl ico" data-lupa aria-label="Ver de cerca"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.8"/><path d="M15.6 15.6 21 21M8 10.5h5M10.5 8v5"/></svg></button>
+</div>
+</div>
+<div class="ctl">
+<button class="ic lq pv" data-lq data-prev aria-label="Jean anterior"><span class="lq-t"><svg width="24" height="13" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M25 7H1M7 1 1 7l6 6"/></svg></span></button>
+<div class="ticks" data-ticks></div>
+<button class="ic lq" data-lq data-auto aria-pressed="false" aria-label="Pasar solo"><span class="lq-t"><svg class="play" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg><svg class="pause" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 4.5h3.5v15H6.5zM14 4.5h3.5v15H14z"/></svg></span></button>
+<button class="ic lq nx" data-lq data-next aria-label="Jean siguiente"><span class="lq-t"><svg width="24" height="13" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h24M19 1l6 6-6 6"/></svg></span></button>
+</div>
+</div>
+<aside class="pn" data-panel></aside>
+</div>
+
+<section class="bens" id="beneficios">
+<div>
+<h2>Lo que ganas al usarlo.</h2>
+<p class="lead">No es un jean barato. Es una prenda que no se repite y que no empieza de cero.</p>
+</div>
+<ul class="bl2">
+<li><b>Ninguna sale igual</b><p>La segunda tela viene de un jean que ya tuvo su vida: su desgaste, su color, su caída. No existe una copia de la tuya.</p></li>
+<li><b>La campana ya viene puesta</b><p>El vuelo nace de la tela añadida, no de pedir una talla más. La cintura y el tiro siguen siendo los tuyos.</p></li>
+<li><b>Tela que ya se asentó</b><p>El denim usado ya encogió y destiñó lo que tenía que destiñir. Lo que ves puesto es lo que te queda después de lavarlo.</p></li>
+<li><b>Dos jeans menos en la basura</b><p>Cada pieza rescata dos prendas que iban al tacho y las devuelve a la calle como una sola.</p></li>
+<li><b>Agua que no se vuelve a gastar</b><p>Fabricar un jean nuevo consume alrededor de 7 500 litros de agua. Esta pieza parte de dos que ya existían.</p><cite>Dato de la ONU</cite></li>
+<li><b>Armada a mano, una por una</b><p>Se corta, se prueba y se cose pieza por pieza. Si la caída no queda bien, esa no sale a la venta.</p></li>
+</ul>
+</section>
+
+<section class="how" id="proceso">
+<h2>De dos jeans viejos a una pieza nueva.</h2>
+<ol class="steps">
+<li><b>Se abre el primero</b><p>Cortamos un jean por la mitad y lo abrimos por los costados para ganar tela.</p></li>
+<li><b>Entra el segundo</b><p>Un jean que ya se usó se cose por debajo. Ahí nace el contraste de dos colores.</p></li>
+<li><b>Cae la campana</b><p>La tela añadida abre el bajo desde la rodilla. Por eso ninguna pieza sale igual a otra.</p></li>
+</ol>
+</section>
+
+<footer class="ft">
+<span class="sp">Urban Feat. Jeans reciclados, hechos a mano.</span>
+<a data-tel-link>Pedidos <span data-tel-txt></span></a>
+<a data-wa-link target="_blank" rel="noopener noreferrer">WhatsApp</a>
+<a data-ig-link target="_blank" rel="noopener noreferrer" hidden>Instagram</a>
+<a href="#admin" data-go="admin">Administrar</a>
+</footer>
+</section>
+
+<!-- ============ CARRITO ============ -->
+<section class="view" id="carrito" aria-label="Carrito"><div class="wrap" data-cart></div></section>
+
+<!-- ============ ADMIN ============ -->
+<section class="view" id="admin" aria-label="Panel de administración"><div data-admin></div></section>
+
+</main>
+
+<div class="det" data-det aria-hidden="true" role="dialog" aria-modal="true" aria-label="Ver el jean de cerca"></div>
+<div id="wipe" hidden aria-hidden="true"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* =======================================================================
+   URBAN FEAT — configuración
+   ===================================================================== */
+const CFG0={
+  phone:'900160790',     // número de contacto
+  cc:'51',               // código de país para WhatsApp (Perú = 51)
+  ig:'',                 // usuario de Instagram, sin @ (vacío = se oculta)
+  sizes:['26','28','30','32','34','36'],
+  pass:'urban67'         // clave del panel de administración
+};
+const JEANS=[
+ {k:'blueblack',    n:'Eclipse',  p:95},
+ {k:'jeansother',   n:'Cielo',    p:87},
+ {k:'jeandisen',    n:'Carbón',   p:89},
+ {k:'jean',         n:'Caramelo', p:92},
+ {k:'blueblacknew', n:'Tormenta', p:85},
+ {k:'combow',       n:'Arena',    p:79},
+ {k:'nwepant',      n:'Militar',  p:98},
+ {k:'nwejs',        n:'Ceniza',   p:83}
+];
+const IMG={"blueblack":{"s":"Urban%20im%C3%A1genes/eclipse.webp","w":558,"h":1078},"jeansother":{"s":"Urban%20im%C3%A1genes/cielo.webp","w":534,"h":1074},"jeandisen":{"s":"Urban%20im%C3%A1genes/carbon.webp","w":536,"h":1064},"jean":{"s":"Urban%20im%C3%A1genes/caramelo.webp","w":535,"h":1063},"blueblacknew":{"s":"Urban%20im%C3%A1genes/tormenta.webp","w":549,"h":1080},"combow":{"s":"Urban%20im%C3%A1genes/arena.webp","w":384,"h":754},"nwepant":{"s":"Urban%20im%C3%A1genes/militar.webp","w":532,"h":1070},"nwejs":{"s":"Urban%20im%C3%A1genes/ceniza.webp","w":489,"h":1012},"othernwemasks":{"s":"Urban%20im%C3%A1genes/ceniza-posterior.webp","w":490,"h":1020}};
+const PINS=[['Unión de las dos telas',50,46],['Caída de la campana',30,90]];
+// foto de espaldas de cada jean (clave del jean → clave de la foto). Los que no tienen la suya usan la de referencia.
+const BACK={nwejs:'othernwemasks'};
+const BACK_REF='othernwemasks';
+
+/* ============================ util ============================ */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const mod=(a,n)=>((a%n)+n)%n;
+const money=n=>'S/ '+n.toFixed(2);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const telFmt=p=>String(p).replace(/\D/g,'').replace(/(\d{3})(\d{3})(\d{3})/,'$1 $2 $3');
+const ls={
+  get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},
+  set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+};
+let tt;function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),2600)}
+
+/* ============================ estado ============================ */
+const K={cfg:'uf-cfg-v2',cart:'uf-cart-v2',ord:'uf-ord-v1'};
+let CFG=Object.assign({},CFG0,ls.get(K.cfg,{}));
+CFG.sizes=(Array.isArray(CFG.sizes)&&CFG.sizes.length?CFG.sizes:CFG0.sizes).map(String);
+/* tallas válidas de un jean: solo las que siguen en la lista general */
+const okSizes=v=>Array.isArray(v)?CFG.sizes.filter(x=>v.map(String).includes(x)):CFG.sizes.slice();
+const newProd=()=>JEANS.map(j=>Object.assign({on:true,s:CFG0.sizes.slice()},j));
+let PROD=(()=>{
+  const saved=ls.get(K.cfg+'-prod',null);
+  const base=newProd();
+  if(!Array.isArray(saved))return base;
+  const by={};base.forEach(b=>by[b.k]=b);
+  const out=[];
+  saved.forEach(s=>{const b=by[s.k];if(b&&!out.includes(b)){Object.assign(b,{n:String(s.n||b.n),p:Number(s.p)||b.p,on:s.on!==false,s:okSizes(s.s)});out.push(b)}});
+  base.forEach(b=>{if(!out.includes(b))out.push(b)});
+  return out;
+})();
+/* tallas que el cliente puede pedir de este jean */
+const availOf=k=>{const p=PROD.find(x=>x.k===k);return p?okSizes(p.s):[]};
+const soldOut=k=>availOf(k).length===0;
+const shown=()=>PROD.filter(p=>p.on&&IMG[p.k]);
+let cart=ls.get(K.cart,[]).filter(e=>e&&PROD.some(p=>p.k===e.k)&&e.q>=1&&e.q<=30).slice(0,40);
+let orders=ls.get(K.ord,[]).slice(0,60);
+const saveCfg=()=>{ls.set(K.cfg,{phone:CFG.phone,cc:CFG.cc,ig:CFG.ig,sizes:CFG.sizes});ls.set(K.cfg+'-prod',PROD.map(p=>({k:p.k,n:p.n,p:p.p,on:p.on,s:p.s})))};
+const saveCart=()=>ls.set(K.cart,cart);
+const count=()=>cart.reduce((a,e)=>a+e.q,0);
+const total=()=>cart.reduce((a,e)=>a+(PROD.find(p=>p.k===e.k)||{p:0}).p*e.q,0);
+const waUrl=t=>'https://wa.me/'+String(CFG.cc||'').replace(/\D/g,'')+String(CFG.phone||'').replace(/\D/g,'')+(t?'?text='+encodeURIComponent(t):'');
+
+/* ======================= liquid morph ======================= */
+const LQ_LAYERS='<span class="lq-bg" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span>'+
+ '<span class="lq-ink" aria-hidden="true"><span class="lq-goo"><i></i><i></i><i></i><i></i><i></i><i></i></span></span>'+
+ '<span class="lq-sp" aria-hidden="true"></span>';
+function lqInit(root=document){
+  $$('[data-lq]',root).forEach(b=>{
+    if(b.dataset.lqOn)return;b.dataset.lqOn='1';
+    const t=document.createElement('span');t.className='lq-t';
+    while(b.firstChild){const c=b.firstChild;if(c.nodeType===1&&c.classList&&c.classList.contains('lq-t')){b.removeChild(c);while(c.firstChild)t.appendChild(c.firstChild)}else t.appendChild(c)}
+    b.insertAdjacentHTML('afterbegin',LQ_LAYERS);b.appendChild(t);
+  });
+}
+function lqOn(b,x,y){
+  const r=b.getBoundingClientRect();if(!r.width)return;
+  const px=x==null?r.width/2:x-r.left, py=y==null?r.height/2:y-r.top;
+  b.style.setProperty('--dx','0px');b.style.setProperty('--dy','0px');
+  if(!b._out||performance.now()-b._out>700){
+    b.style.setProperty('--x',px.toFixed(1)+'px');
+    b.style.setProperty('--y',py.toFixed(1)+'px');
+    b.style.setProperty('--d',(2*Math.hypot(Math.max(px,r.width-px),Math.max(py,r.height-py))+10).toFixed(0)+'px');
+  }
+  b._out=0;b.classList.add('hot');
+}
+function lqOff(b,x,y){
+  const r=b.getBoundingClientRect();
+  if(r.width&&x!=null){
+    const dx=(x-r.left)-r.width/2, dy=(y-r.top)-r.height/2, m=Math.hypot(dx,dy)||1;
+    b.style.setProperty('--dx',(dx/m*16).toFixed(1)+'px');
+    b.style.setProperty('--dy',(dy/m*16).toFixed(1)+'px');
+  }
+  b._out=performance.now();b.classList.remove('hot');
+}
+function splash(b,x,y){
+  if(RM)return;
+  const lay=$('.lq-sp',b);if(!lay)return;
+  const r=b.getBoundingClientRect(),cx=x-r.left,cy=y-r.top;
+  for(let i=0;i<4;i++){
+    const u=document.createElement('u');
+    lay.appendChild(u);
+    const a=(-130+Math.random()*80+i*90)*Math.PI/180, d=26+Math.random()*26;
+    u.style.left=cx+'px';u.style.top=cy+'px';
+    const an=u.animate([
+      {transform:'translate(0,0) scale(1)',opacity:1},
+      {transform:`translate(${(Math.cos(a)*d).toFixed(1)}px,${(Math.sin(a)*d).toFixed(1)}px) scale(.15)`,opacity:0}
+    ],{duration:620+Math.random()*220,easing:'cubic-bezier(.2,.7,.3,1)'});
+    an.onfinish=()=>u.remove();
+  }
+}
+const lqOf=e=>e.target&&e.target.closest?e.target.closest('.lq'):null;
+document.addEventListener('pointerover',e=>{if(e.pointerType==='touch')return;const b=lqOf(e);if(b&&!b.contains(e.relatedTarget))lqOn(b,e.clientX,e.clientY)});
+document.addEventListener('pointerout',e=>{if(e.pointerType==='touch')return;const b=lqOf(e);if(b&&!b.contains(e.relatedTarget))lqOff(b,e.clientX,e.clientY)});
+document.addEventListener('pointerdown',e=>{const b=lqOf(e);if(!b)return;splash(b,e.clientX,e.clientY);
+  if(e.pointerType==='touch'){lqOn(b,e.clientX,e.clientY);setTimeout(()=>lqOff(b,e.clientX,e.clientY),680)}},{passive:true});
+document.addEventListener('focusin',e=>{const b=lqOf(e);if(b&&b.matches(':focus-visible'))lqOn(b)});
+document.addEventListener('focusout',e=>{const b=lqOf(e);if(b&&!b.contains(e.relatedTarget))lqOff(b)});
+
+/* ==================== transición líquida ==================== */
+let wiping=false;
+function wipe(origin,swap){
+  if(RM||wiping){swap();return}
+  wiping=true;
+  const w=$('#wipe');w.hidden=false;w.innerHTML='';
+  let cx=innerWidth/2,cy=innerHeight/2;
+  if(origin&&origin.getBoundingClientRect){const r=origin.getBoundingClientRect();cx=r.left+r.width/2;cy=r.top+r.height/2}
+  const R=Math.hypot(Math.max(cx,innerWidth-cx),Math.max(cy,innerHeight-cy))*1.06;
+  const mk=(d,ox,oy)=>{const s=document.createElement('span');
+    s.style.cssText=`left:${cx+ox}px;top:${cy+oy}px;width:${d}px;height:${d}px`;w.appendChild(s);return s};
+  const drops=[[R*.34,-R*.2,-R*.16],[R*.3,R*.22,R*.13],[R*.26,-R*.1,R*.24]].map(a=>mk(a[0],a[1],a[2]));
+  const main=mk(R*2,0,0);
+  drops.forEach((d,i)=>d.animate([{transform:'translate(-50%,-50%) scale(0)'},{transform:'translate(-50%,-50%) scale(1)'}],
+    {duration:430,delay:i*42,easing:'cubic-bezier(.3,0,.2,1)',fill:'forwards'}));
+  const a=main.animate([
+    {transform:'translate(-50%,-50%) scale(0)',borderRadius:'44% 56% 59% 41% / 53% 45% 55% 47%'},
+    {transform:'translate(-50%,-50%) scale(.62)',borderRadius:'47% 53% 54% 46% / 51% 48% 52% 49%',offset:.52},
+    {transform:'translate(-50%,-50%) scale(1)',borderRadius:'50%'}
+  ],{duration:600,delay:70,easing:'cubic-bezier(.62,0,.3,1)',fill:'forwards'});
+  a.onfinish=()=>{
+    swap();
+    const b=main.animate([{opacity:1,transform:'translate(-50%,-50%) scale(1)'},{opacity:0,transform:'translate(-50%,-50%) scale(1.07)'}],
+      {duration:540,easing:'cubic-bezier(.16,1,.3,1)',fill:'forwards'});
+    drops.forEach(d=>d.animate([{opacity:1},{opacity:0}],{duration:240,fill:'forwards'}));
+    b.onfinish=()=>{w.hidden=true;w.innerHTML='';wiping=false};
+  };
+}
+
+/* ========================= router ========================= */
+let view='shop';
+const VIEWS={shop:'tienda',cart:'carrito',admin:'admin'};
+function show(v){
+  view=v;
+  Object.entries(VIEWS).forEach(([k,id])=>{
+    const el=document.getElementById(id);
+    el.classList.toggle('on',k===v);
+    if(k===v){el.classList.remove('anim');void el.offsetWidth;if(!RM)el.classList.add('anim')}
+  });
+  $$('.nv a').forEach(a=>a.removeAttribute('aria-current'));
+  const na=$(`.nv a[data-go="${v}"]`);if(na)na.setAttribute('aria-current','page');
+  if(v==='cart')renderCart();
+  if(v==='admin')renderAdmin();
+  scrollTo({top:0,behavior:'auto'});
+  if(location.hash.slice(1)!==VIEWS[v])history.replaceState(null,'',' #'+VIEWS[v]);
+}
+function go(v,origin){
+  if(v===view){if(v!=='shop')return;scrollTo({top:0,behavior:RM?'auto':'smooth'});return}
+  closeDet(true);
+  wipe(origin,()=>show(v));
+}
+/* ---- menú de pantalla angosta ---- */
+const burger=$('[data-burger]'),menuEl=$('[data-menu]'),scrim=$('[data-scrim]');
+let menuOpen=false;
+function setMenu(on){
+  menuOpen=!!on;
+  burger.setAttribute('aria-expanded',String(menuOpen));
+  burger.setAttribute('aria-label',menuOpen?'Cerrar el menú':'Abrir el menú');
+  menuEl.classList.toggle('on',menuOpen);
+  scrim.hidden=false;scrim.classList.toggle('on',menuOpen);
+}
+const closeMenu=()=>{if(menuOpen)setMenu(false)};
+burger.addEventListener('click',()=>setMenu(!menuOpen));
+scrim.addEventListener('click',closeMenu);
+addEventListener('resize',()=>{if(menuOpen&&innerWidth>900)closeMenu()});
+
+/* lleva a una sección de la tienda, volviendo primero a la tienda si hace falta */
+function goSection(id,origin){
+  const hit=()=>{const el=$(id);if(el)el.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})};
+  if(view!=='shop'){go('shop',origin);setTimeout(hit,RM?0:1250)}
+  else setTimeout(hit,menuOpen?240:0);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-go]');
+  if(g){e.preventDefault();closeMenu();go(g.dataset.go,g);return}
+  const h=e.target.closest('a[href^="#"]');
+  if(!h)return;
+  const id=h.getAttribute('href');
+  if(id==='#proceso'||id==='#beneficios'){e.preventDefault();closeMenu();goSection(id,h)}
+});
+
+/* ===================== datos de contacto ===================== */
+function paintContact(){
+  $$('[data-tel-txt]').forEach(e=>e.textContent=telFmt(CFG.phone));
+  $$('[data-tel-link]').forEach(e=>e.href='tel:'+String(CFG.phone).replace(/\D/g,''));
+  $$('[data-wa-link]').forEach(e=>e.href=waUrl('Hola Urban Feat, quiero información sobre los jeans.'));
+  $$('[data-ig-link]').forEach(e=>{if(CFG.ig){e.href='https://instagram.com/'+CFG.ig;e.hidden=false}else e.hidden=true});
+}
+
+/* ========================= carrusel ========================= */
+const stage=$('.stage'),actors=$('[data-actors]'),ticksBox=$('[data-ticks]'),panel=$('[data-panel]'),live=$('[data-live]');
+let list=shown(),N=list.length,ACT=N,STEP=0;
+let index=0,target=0,cur=-1.2,vel=0,playing=false,touched=false,timer,raf=0,last=0,drag=null,hoverPanel=false;
+let bodies=[];
+
+function buildActors(){
+  list=shown();N=list.length;
+  if(!N){actors.innerHTML='<p style="padding:40px;color:var(--m)">No hay jeans visibles. Actívalos en el panel de administración.</p>';bodies=[];ticksBox.innerHTML='';panel.innerHTML='';return}
+  ACT=N;while(ACT<9)ACT+=N;
+  STEP=2*Math.PI/ACT;
+  actors.innerHTML='';bodies=[];
+  for(let a=0;a<ACT;a++){
+    const j=list[a%N],im=IMG[j.k];
+    const d=document.createElement('div');d.className='mdl';d.dataset.a=a;d.setAttribute('aria-hidden','true');
+    d.innerHTML=`<span class="sh"></span><div class="fig" style="--ar:${(im.w/im.h).toFixed(4)}">`+
+      `<img src="${im.s}" alt="${esc(j.n)}" draggable="false" width="${im.w}" height="${im.h}">`+
+      `<button class="hit" tabindex="-1" aria-label="Ver ${esc(j.n)}"></button></div>`;
+    actors.appendChild(d);bodies.push(d);
+  }
+  ticksBox.innerHTML=list.map((j,i)=>`<button class="tk" data-tick="${i}" aria-current="false" aria-label="Jean ${i+1}: ${esc(j.n)}">`+
+    `<span class="br"></span><span class="tl">${String(i+1).padStart(2,'0')}<span class="tn">&nbsp;&nbsp;${esc(j.n)}</span></span></button>`).join('');
+  if(index>=N)index=0;
+  target=Math.round(target);
+  setIndex(mod(index,N),true);render();
+}
+function render(){
+  if(!bodies.length)return;
+  const W=stage.clientWidth,H=stage.clientHeight,m=W<750,fs=1.07;
+  const mh=Math.max(170,Math.round((H-46)/fs));
+  stage.style.setProperty('--mh',mh+'px');
+  const R=(m?.74:.6)*W,PP=(m?1.95:1.7)*W,floor=H-26,hor=.34*H,T=2*Math.PI;
+  bodies.forEach((b,a)=>{
+    let f=((a-cur)*STEP)%T;if(f>Math.PI)f-=T;if(f<=-Math.PI)f+=T;
+    const z=R*(1-Math.cos(f)),ps=PP/(PP+z),sl=Math.abs(f)/STEP;
+    const sc=ps*(1+(fs-1)*Math.min(1,Math.max(0,1-sl))),x=W/2+R*Math.sin(f)*ps,feet=hor+(floor-hor)*ps;
+    const bl=sl<=1?1.9*sl:Math.min(1.9+(sl-1)*2.1,6.5);
+    const op=Math.min(1,Math.max(0,(Math.cos(f)+.52)/.3));
+    b.style.transform=`translate3d(${x.toFixed(1)}px,${(-(H-feet)).toFixed(1)}px,0) translateX(-50%) scale(${sc.toFixed(4)})`;
+    b.style.opacity=op.toFixed(3);
+    b.style.zIndex=Math.round(sc*1000);
+    b.style.filter=bl>.06?`blur(${bl.toFixed(1)}px)`:'';
+    b.style.visibility=op<.012?'hidden':'';
+    b.style.pointerEvents=op<.5?'none':'';
+    const k=mod(a-Math.round(target),ACT),near=k!==0&&(k<=2||k>=ACT-2);
+    const hit=b.querySelector('.hit');if(hit)hit.tabIndex=near?0:-1;
+    b.setAttribute('aria-hidden',near||k===0?'false':'true');
+  });
+}
+function loop(t){
+  raf=0;const dt=Math.min(.034,last?(t-last)/1000:1/60);last=t;
+  const Ks=96,C=2*Math.sqrt(Ks),h=dt/3;
+  if(RM)cur=target;else for(let s=0;s<3;s++){const acc=-Ks*(cur-target)-C*vel;vel+=acc*h;cur+=vel*h}
+  if(Math.abs(cur-target)<=5e-4&&Math.abs(vel)<=5e-4&&!drag){cur=target;vel=0;last=0;render();return}
+  render();raf=requestAnimationFrame(loop);
+}
+const kick=()=>{if(!raf&&!document.hidden)raf=requestAnimationFrame(loop)};
+function setIndex(i,silent){
+  if(i===index&&!silent)return;
+  index=i;
+  if(!silent){closeDet(true);live.textContent=`Jean ${i+1}: ${list[i].n}`}
+  $$('.tk',ticksBox).forEach((t,j)=>{t.setAttribute('aria-current',j===i);t.classList.toggle('past',j<i)});
+  renderPanel();restart();
+}
+const moveTo=T=>{target=T;setIndex(mod(T,N));kick()};
+const next=()=>moveTo(Math.round(target)+1),prev=()=>moveTo(Math.round(target)-1);
+function jump(i){let d=mod(i-index,N);if(d>N/2)d-=N;moveTo(Math.round(target)+d)}
+function restart(){
+  clearTimeout(timer);
+  const t=$$('.tk',ticksBox);t.forEach(x=>x.classList.remove('run'));
+  if(t[index]){void t[index].offsetWidth;t[index].classList.add('run')}
+  timer=setTimeout(()=>{
+    if(playing&&!drag&&!document.hidden&&!hoverPanel&&!touched&&view==='shop'&&!$('[data-det]').classList.contains('on'))next();
+    else restart();
+  },5200);
+}
+function play(on){playing=on;$('#tienda').classList.toggle('playing',on);$('[data-auto]').setAttribute('aria-pressed',String(on));restart()}
+function engage(){if(!touched){touched=true;play(false)}}
+
+/* =========================== panel =========================== */
+let chosen={};
+function renderPanel(){
+  if(!N)return;
+  const j=list[index],inCart=cart.find(e=>e.k===j.k);
+  const av=availOf(j.k),out=!av.length;
+  if(chosen[j.k]&&!av.includes(chosen[j.k]))delete chosen[j.k];
+  panel.innerHTML=`<div class="pbox">
+  <p class="pnum">${String(index+1).padStart(2,'0')} / ${String(N).padStart(2,'0')}</p>
+  <h2 class="pnm">${esc(j.n)}</h2>
+  <p class="pmt">Pieza única · dos jeans reciclados en uno${out?' · <b class="agot">Agotado</b>':''}</p>
+  <p class="ppr">${money(j.p)}</p>
+  <fieldset class="fld"><legend>${out?'Talla':'Elige tu talla'}</legend><div class="pills">
+  ${CFG.sizes.map(s=>av.includes(s)
+    ?`<label class="pl lq" data-lq><input type="radio" name="sz" value="${esc(s)}"${chosen[j.k]===s?' checked':''}><span class="lq-t">${esc(s)}</span></label>`
+    :`<span class="pl out" aria-disabled="true" title="${esc(j.n)} no está en talla ${esc(s)}"><span>${esc(s)}</span></span>`).join('')}
+  </div><p class="szmsg">${out?'Esta pieza está agotada. Escríbenos y te avisamos si vuelve.':'Lo tachado es lo que no hay en esta pieza. Cada jean es único, por eso no están todas las tallas.'}</p></fieldset>
+  <button class="buy lq dk" data-lq data-add${out?' disabled':''}><span class="lq-t"><span class="t1">${out?'Agotado':'Agregar al carrito'}</span><span class="ck"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m4.5 12.5 5 5L19.5 7"/></svg>&nbsp;En tu carrito</span></span></button>
+  <div class="grow">
+   <button class="gl" data-lupa><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.8"/><path d="M15.6 15.6 21 21M8 10.5h5M10.5 8v5"/></svg>Ver de cerca</button>
+  </div>
+  <dl class="facts">
+   <div><dt>Material</dt><dd>Dos jeans reciclados</dd></div>
+   <div><dt>Corte</dt><dd>Campana desde la rodilla</dd></div>
+   <div><dt>Hecho</dt><dd>A mano, pieza por pieza</dd></div>
+  </dl>
+  </div>
+  <div class="pfoot">
+   <p class="lead">Coordinamos por WhatsApp<br><b>${telFmt(CFG.phone)}</b></p>
+   <button class="buy lq dk" data-lq data-add style="margin:0;max-width:230px"${out?' disabled':''}><span class="lq-t">${out?'Agotado':(inCart?'Agregar otro':'Agregar al carrito')}</span></button>
+  </div>`;
+  if(inCart)$$('[data-add]',panel).forEach(b=>b.classList.add('done'));
+  lqInit(panel);
+}
+panel.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hoverPanel=true});
+panel.addEventListener('pointerleave',()=>{hoverPanel=false;restart()});
+panel.addEventListener('change',e=>{if(e.target.name==='sz'){chosen[list[index].k]=e.target.value;engage()}});
+panel.addEventListener('click',e=>{
+  engage();
+  if(e.target.closest('[data-add]')){
+    const j=list[index],av=availOf(j.k);
+    if(!av.length){toast('Esta pieza está agotada');return}
+    const sz=chosen[j.k]||($('input[name=sz]:checked',panel)||{}).value;
+    if(!sz||!av.includes(sz)){toast('Elige tu talla primero');const f=$('.pills',panel);if(f)f.scrollIntoView({block:'center',behavior:RM?'auto':'smooth'});return}
+    addToCart(j.k,sz);
+  }
+  if(e.target.closest('[data-lupa]'))openDet();
+});
+
+/* ========================== carrito ========================== */
+function addToCart(k,size){
+  const e=cart.find(x=>x.k===k&&x.s===size);
+  if(e)e.q=Math.min(30,e.q+1);else cart.push({k,s:size,q:1});
+  saveCart();paintCount();renderPanel();
+  toast('Agregado al carrito');
+  if(navigator.vibrate&&!RM)navigator.vibrate(11);
+}
+function paintCount(){$$('[data-count]').forEach(e=>e.textContent=count())}
+const cartBox=$('[data-cart]');
+function renderCart(){
+  paintCount();
+  if(!cart.length){
+    cartBox.innerHTML=`<div class="ch"><h2>Tu carrito</h2></div>
+    <div class="empty"><h3>Todavía no hay nada aquí</h3>
+    <p>Elige un jean y su talla para armar tu pedido.</p>
+    <button class="lq dk" data-lq data-go="shop"><span class="lq-t">Ver los jeans</span></button></div>`;
+    lqInit(cartBox);return;
+  }
+  const rows=cart.map((e,i)=>{
+    const p=PROD.find(x=>x.k===e.k),im=IMG[e.k],gone=!availOf(e.k).includes(e.s);
+    return `<li class="ci" style="--i:${i}">
+    <div class="thumb"><img src="${im.s}" alt="${esc(p.n)}"></div>
+    <div class="info"><h3>${esc(p.n)}</h3><p class="meta">Talla ${esc(e.s)} · ${money(p.p)} por pieza</p>
+     ${gone?'<p class="gone">Ya no queda en esta talla. Quítala o escríbenos para ver otra.</p>':''}
+     <div class="rowb">
+      <span class="qty"><button data-q="-1" data-i="${i}" aria-label="Quitar uno">−</button><span class="mono">${e.q}</span><button data-q="1" data-i="${i}" aria-label="Agregar uno">+</button></span>
+      <button class="lnk" data-rm="${i}">Quitar</button>
+     </div></div>
+    <p class="line mono">${money(p.p*e.q)}</p></li>`;
+  }).join('');
+  cartBox.innerHTML=`<div class="ch"><h2>Tu carrito</h2><p class="cnt">${count()} ${count()===1?'pieza':'piezas'}</p></div>
+  <ul class="clist">${rows}</ul>
+  <div class="sum">
+   <p class="note">El pedido se envía por WhatsApp al <b>${telFmt(CFG.phone)}</b> para coordinar pago y entrega.
+   Aquí no se cobra nada y no se guarda ningún dato de pago. Como cada jean es una pieza única, confirmamos el stock al responderte.</p>
+   <div class="tot">
+    <div class="tr"><span>Piezas</span><span class="mono">${count()}</span></div>
+    <div class="tr"><span>Entrega</span><span>A coordinar</span></div>
+    <div class="tr big"><span>Total</span><b class="mono">${money(total())}</b></div>
+    <button class="send lq dk" data-lq data-send><span class="lq-t">Enviar pedido por WhatsApp
+     <svg width="20" height="11" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h24M19 1l6 6-6 6"/></svg></span></button>
+    <button class="lq ol" data-lq data-go="shop" style="width:100%;min-height:50px;margin-top:9px"><span class="lq-t">Seguir viendo</span></button>
+   </div>
+  </div>`;
+  lqInit(cartBox);
+}
+cartBox.addEventListener('click',e=>{
+  const q=e.target.closest('[data-q]');
+  if(q){const i=+q.dataset.i,d=+q.dataset.q;cart[i].q+=d;if(cart[i].q<1)cart.splice(i,1);saveCart();renderCart();renderPanel();return}
+  const r=e.target.closest('[data-rm]');
+  if(r){const row=r.closest('.ci');const done=()=>{cart.splice(+r.dataset.rm,1);saveCart();renderCart();renderPanel()};
+    if(RM)done();else{const a=row.animate([{opacity:1},{opacity:0,transform:'translateX(-26px)'}],{duration:280,easing:'ease-in',fill:'forwards'});a.onfinish=done}
+    return}
+  if(e.target.closest('[data-send]'))sendOrder();
+});
+function sendOrder(){
+  if(!cart.length)return;
+  const lines=cart.map((e,i)=>{const p=PROD.find(x=>x.k===e.k);return `${i+1}. ${p.n} · talla ${e.s} · x${e.q} · ${money(p.p*e.q)}`});
+  const txt=`Hola Urban Feat, quiero hacer este pedido:\n\n${lines.join('\n')}\n\nTotal: ${money(total())}`;
+  orders.unshift({d:Date.now(),t:total(),items:cart.map(e=>({n:(PROD.find(x=>x.k===e.k)||{}).n,s:e.s,q:e.q}))});
+  orders=orders.slice(0,60);ls.set(K.ord,orders);
+  const w=window.open(waUrl(txt),'_blank','noopener');
+  if(!w){location.href=waUrl(txt)}
+  toast('Abriendo WhatsApp con tu pedido');
+}
+
+/* ===================== detalle + lupa ===================== */
+const det=$('[data-det]');
+let lensOn=true,lensEl=null,imgEl=null,side='front',flipping=false;
+const backKey=k=>BACK[k]||BACK_REF;
+const imgKey=()=>side==='back'?backKey(list[index].k):list[index].k;
+const isRef=()=>side==='back'&&!BACK[list[index].k];
+function openDet(to){
+  if(!N)return;
+  engage();
+  side=to==='back'?'back':'front';flipping=false;
+  const j=list[index],im=IMG[imgKey()];
+  det.innerHTML=`<div class="dstage" data-close-area>
+   <div class="dimg" data-dimg><img src="${im.s}" alt="${esc(j.n)}${side==='back'?' por detrás':''}" draggable="false">
+   ${PINS.map((p,i)=>`<button class="pin" data-tip="${esc(p[0])}" style="left:${p[1]}%;top:${p[2]}%;--pi:${i+1}" aria-label="${esc(p[0])}"><i>${i+1}</i></button>`).join('')}
+   <div class="lens" data-lens></div></div>
+  </div>
+  <div class="dtop"><div><p class="nmz">${esc(j.n)}</p><p class="szz">${money(j.p)}</p><p class="szz note" data-note>Foto de referencia. El color de atrás cambia en cada jean.</p></div>
+   <button class="gx" data-close aria-label="Cerrar"><span class="gx-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path class="xa" d="M6 6l12 12"/><path class="xb" d="M18 6 6 18"/></svg></span></button></div>
+  <div class="dtools">
+   <button class="gl ${lensOn?'on':''}" data-toggle-lens aria-pressed="${lensOn}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.8"/><path d="M15.6 15.6 21 21M8 10.5h5M10.5 8v5"/></svg>Lupa</button>
+   <button class="gl" data-flip aria-pressed="false"><svg class="turn" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.6-3.4M4 4v4.2h4.2M4 13a8 8 0 0 0 14.6 3.4M20 20v-4.2h-4.2"/></svg><span data-flip-t>Vista posterior</span></button>
+   <button class="gl" data-add-det>Agregar al carrito</button>
+  </div>`;
+  lensEl=$('[data-lens]',det);imgEl=$('.dimg img',det);
+  paintSide();fitDet();
+  det.classList.toggle('lupa',lensOn);
+  det.setAttribute('aria-hidden','false');
+  void det.offsetWidth;det.classList.add('on');
+  $('[data-close]',det).focus({preventScroll:true});
+}
+function closeDet(quiet){
+  if(!det.classList.contains('on'))return;
+  det.classList.remove('on');det.setAttribute('aria-hidden','true');
+  lensEl=imgEl=null;
+  setTimeout(()=>{if(!det.classList.contains('on')){det.innerHTML='';det.classList.remove('bk','ref')}},600);
+  if(!quiet&&stage)stage.focus({preventScroll:true});
+  restart();
+}
+function paintSide(){
+  const back=side==='back';
+  det.classList.toggle('bk',back);det.classList.toggle('ref',isRef());
+  const b=$('[data-flip]',det);
+  if(b){b.classList.toggle('on',back);b.setAttribute('aria-pressed',String(back));
+    $('[data-flip-t]',b).textContent=back?'Vista frontal':'Vista posterior';
+    b.setAttribute('aria-label',back?'Volver a la vista frontal':'Ver el jean por detrás')}
+}
+function flipDet(to){
+  if(!det.classList.contains('on')||flipping)return;
+  const box=$('.dimg',det);if(!box||!imgEl)return;
+  to=to||(side==='front'?'back':'front');if(to===side)return;
+  const swap=()=>{
+    side=to;const j=list[index];
+    imgEl.src=IMG[imgKey()].s;imgEl.alt=j.n+(side==='back'?' por detrás':'');
+    paintSide();fitDet();
+  };
+  if(lensEl)lensEl.classList.remove('on');
+  if(RM||!box.animate){swap();return}
+  flipping=true;
+  const a=box.animate([{transform:'rotateY(0deg)'},{transform:'rotateY(88deg) scale(.97)'}],{duration:270,easing:'cubic-bezier(.55,0,.85,.55)',fill:'forwards'});
+  a.onfinish=()=>{
+    swap();
+    const b=box.animate([{transform:'rotateY(-88deg) scale(.97)'},{transform:'rotateY(0deg)'}],{duration:760,easing:'cubic-bezier(.2,1.12,.3,1)',fill:'forwards'});
+    b.onfinish=()=>{a.cancel();b.cancel();flipping=false};
+  };
+}
+function fitDet(){
+  const st=$('.dstage',det),box=$('.dimg',det);
+  if(!st||!box||!N)return;
+  const r=st.getBoundingClientRect(),im=IMG[imgKey()],ar=im.w/im.h;
+  let h=r.height,w=h*ar;
+  if(w>r.width){w=r.width;h=w/ar}
+  box.style.width=w.toFixed(1)+'px';box.style.height=h.toFixed(1)+'px';
+}
+const Z=1.9;
+function moveLens(x,y,touch){
+  if(!lensOn||!lensEl||!imgEl)return;
+  const r=imgEl.getBoundingClientRect(),dr=$('.dimg',det).getBoundingClientRect();
+  const px=x-r.left,py=y-r.top;
+  if(px<0||py<0||px>r.width||py>r.height){lensEl.classList.remove('on');return}
+  const L=Math.max(150,Math.min(248,r.width*.62));
+  const off=touch?L*.62+18:0;
+  lensEl.style.width=lensEl.style.height=L+'px';
+  lensEl.style.left=(x-dr.left)+'px';lensEl.style.top=(y-dr.top-off)+'px';
+  lensEl.style.backgroundImage=`url("${imgEl.getAttribute('src')}")`;
+  lensEl.style.backgroundSize=`${(r.width*Z).toFixed(1)}px ${(r.height*Z).toFixed(1)}px`;
+  lensEl.style.backgroundPosition=`${(-(px*Z-L/2)).toFixed(1)}px ${(-(py*Z-L/2)).toFixed(1)}px`;
+  lensEl.classList.add('on');
+}
+det.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')moveLens(e.clientX,e.clientY)});
+det.addEventListener('pointerleave',()=>lensEl&&lensEl.classList.remove('on'));
+det.addEventListener('pointerdown',e=>{
+  if(e.pointerType==='mouse')return;
+  if(e.target.closest('.dimg')){e.preventDefault();moveLens(e.clientX,e.clientY,true);det._t=e.pointerId}},{passive:false});
+det.addEventListener('pointermove',e=>{if(det._t===e.pointerId){e.preventDefault();moveLens(e.clientX,e.clientY,true)}},{passive:false});
+det.addEventListener('pointerup',e=>{if(det._t===e.pointerId){det._t=null;setTimeout(()=>lensEl&&lensEl.classList.remove('on'),900)}});
+det.addEventListener('click',e=>{
+  if(e.target.closest('[data-close]'))return closeDet();
+  if(e.target.closest('[data-toggle-lens]')){
+    lensOn=!lensOn;det.classList.toggle('lupa',lensOn);
+    const b=e.target.closest('[data-toggle-lens]');b.classList.toggle('on',lensOn);b.setAttribute('aria-pressed',String(lensOn));
+    if(!lensOn&&lensEl)lensEl.classList.remove('on');
+    toast(lensOn?'Lupa activada: pasa el dedo o el cursor sobre el jean':'Lupa desactivada');return}
+  if(e.target.closest('[data-flip]'))return flipDet();
+  if(e.target.closest('[data-add-det]')){
+    const j=list[index],sz=chosen[j.k];
+    if(!sz){closeDet();toast('Elige tu talla primero');return}
+    addToCart(j.k,sz);return}
+  const pin=e.target.closest('.pin');if(pin)return;
+  if(e.target.closest('[data-close-area]')&&!e.target.closest('.dimg'))closeDet();
+});
+
+/* onda de vidrio al presionar la X */
+document.addEventListener('pointerdown',e=>{
+  const g=e.target.closest&&e.target.closest('.gx');if(!g||RM)return;
+  const r=g.getBoundingClientRect(),i=document.createElement('i');i.className='gx-r';
+  i.style.left=(e.clientX-r.left)+'px';i.style.top=(e.clientY-r.top)+'px';
+  g.appendChild(i);i.addEventListener('animationend',()=>i.remove());
+});
+
+/* ====================== eventos tienda ====================== */
+const shopEl=$('#tienda');
+shopEl.addEventListener('click',e=>{
+  if(e.target.closest('[data-next]'))return next();
+  if(e.target.closest('[data-prev]'))return prev();
+  const tk=e.target.closest('[data-tick]');if(tk)return jump(+tk.dataset.tick);
+  if(e.target.closest('[data-auto]')){if(!playing)touched=false;return play(!playing)}
+  if(e.target.closest('[data-lupa]')){engage();return openDet()}
+  const hit=e.target.closest('.hit');
+  if(hit&&!shopEl._moved){
+    const a=+hit.closest('.mdl').dataset.a;
+    let d=mod(a-Math.round(target),ACT);if(d>ACT/2)d-=ACT;
+    if(d===0)openDet();else moveTo(Math.round(target)+d);
+  }
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){closeDet();closeMenu()}
+  if(e.target===stage){if(e.key==='ArrowRight'){e.preventDefault();next()}if(e.key==='ArrowLeft'){e.preventDefault();prev()}}
+});
+stage.addEventListener('pointerdown',e=>{
+  if(e.pointerType==='mouse'&&e.button!==0)return;
+  drag={x:e.clientX,y:e.clientY,t:target,id:e.pointerId,on:false,s:[{x:e.clientX,t:performance.now()}]};
+});
+stage.addEventListener('pointermove',e=>{
+  if(!drag||e.pointerId!==drag.id)return;
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+  drag.s.push({x:e.clientX,t:performance.now()});if(drag.s.length>6)drag.s.shift();
+  if(!drag.on){
+    if(Math.abs(dy)>10&&Math.abs(dy)>Math.abs(dx)){drag=null;return}
+    if(Math.abs(dx)>8&&Math.abs(dx)>1.2*Math.abs(dy)){drag.on=true;shopEl._moved=true;stage.classList.add('drag');try{stage.setPointerCapture(e.pointerId)}catch(_){}}
+  }
+  if(drag.on){const unit=Math.max(118,.3*stage.clientWidth);target=drag.t-dx/unit;kick()}
+});
+function endDrag(e){
+  if(!drag||e.pointerId!==drag.id)return;
+  const d=drag;drag=null;stage.classList.remove('drag');
+  if(!d.on)return;
+  engage();
+  const dx=e.clientX-d.x,f=d.s[0],l=d.s[d.s.length-1];
+  const vx=(l.x-f.x)/Math.max(1,l.t-f.t),from=Math.round(d.t),unit=Math.max(118,.3*stage.clientWidth);
+  let i;
+  if(stage.clientWidth<750)i=(Math.abs(dx)>30||Math.abs(vx)>.3)?from+(dx>0?-1:1):from;
+  else{i=Math.round(target-vx*160/unit);if(i===from&&Math.abs(vx)>.3)i=from+(vx<0?1:-1);i=Math.max(from-2,Math.min(from+2,i))}
+  moveTo(i);setTimeout(()=>shopEl._moved=false,70);
+}
+stage.addEventListener('pointerup',endDrag);stage.addEventListener('pointercancel',endDrag);
+let acc=0,lock=0;
+stage.addEventListener('wheel',e=>{
+  if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();if(performance.now()<lock)return;
+    acc+=e.deltaX;if(Math.abs(acc)>45){acc>0?next():prev();acc=0;lock=performance.now()+520}}
+},{passive:false});
+new ResizeObserver(()=>{render();kick()}).observe(stage);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)kick()});
+
+/* =========================== admin =========================== */
+const adminBox=$('[data-admin]');
+let authed=sessionStorage.getItem('uf-auth')==='1',tab='prod',dirty=false;
+function renderAdmin(){
+  if(!authed){
+    adminBox.innerHTML=`<div class="gate"><h2>Panel de Urban Feat</h2>
+    <p>Esta zona es para administrar la tienda: jeans, precios, tallas y contacto.</p>
+    <form data-login><label class="sr" for="pw">Clave</label>
+    <input class="inp" id="pw" type="password" autocomplete="current-password" placeholder="Clave" required>
+    <button class="lq dk" data-lq type="submit"><span class="lq-t">Entrar</span></button>
+    <button class="lq ol" data-lq type="button" data-go="shop" style="min-height:50px"><span class="lq-t">Volver a la tienda</span></button>
+    </form><p class="err" data-err hidden>Clave incorrecta. Intenta de nuevo.</p></div>`;
+    lqInit(adminBox);return;
+  }
+  const tabs=[['prod','Jeans'],['size','Tallas'],['cont','Contacto'],['ord','Pedidos']];
+  adminBox.innerHTML=`<div class="wrap">
+  <div class="ahd"><h2>Panel de administración</h2>
+   <div style="display:flex;gap:9px"><button class="gl" data-go="shop">Ver la tienda</button><button class="gl" data-logout>Salir</button></div></div>
+  <div class="tabs" role="tablist"><span class="mark" data-mark></span>
+   ${tabs.map(([k,l])=>`<button class="tab" role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}</button>`).join('')}</div>
+  <div class="pane" data-pane></div></div>`;
+  renderPane();lqInit(adminBox);
+  requestAnimationFrame(moveMark);
+}
+function moveMark(){
+  const m=$('[data-mark]',adminBox),a=$(`[data-tab="${tab}"]`,adminBox);
+  if(!m||!a)return;
+  m.style.width=a.offsetWidth+'px';
+  m.style.transform=`translateX(${a.offsetLeft-5}px)`;
+}
+function renderPane(){
+  const pane=$('[data-pane]',adminBox);if(!pane)return;
+  if(tab==='prod'){
+    pane.innerHTML=`<p class="note" style="margin-bottom:18px">Cambia el nombre y el precio, marca las tallas que tienes de cada jean, ordénalos o escóndelos. Lo que no marques le sale tachado al cliente. Los cambios se guardan en este navegador.</p>
+    <div data-rows>${PROD.map((p,i)=>`<div class="arow${p.on?'':' off'}" data-k="${p.k}" style="--i:${i}">
+      <div class="th"><img src="${IMG[p.k]?IMG[p.k].s:''}" alt=""></div>
+      <input class="inp" data-f="n" value="${esc(p.n)}" aria-label="Nombre del jean">
+      <label class="pw"><span>S/</span><input class="inp mono" data-f="p" type="number" min="1" max="9999" step="1" value="${p.p}" aria-label="Precio de ${esc(p.n)} en soles" inputmode="numeric"></label>
+      <div class="mv"><button data-mv="-1" aria-label="Subir"${i===0?' disabled':''}><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+      <button data-mv="1" aria-label="Bajar"${i===PROD.length-1?' disabled':''}><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12l7 7 7-7"/></svg></button></div>
+      <span class="swwrap"><button class="sw" role="switch" aria-checked="${p.on}" aria-label="Mostrar ${esc(p.n)} en la tienda"></button></span>
+      <div class="szs" role="group" aria-label="Tallas que tienes de ${esc(p.n)}"><span class="szl">Tengo en</span>
+      ${CFG.sizes.map(z=>{const on=okSizes(p.s).includes(z);return `<button class="szb${on?' on':''}" data-sz="${esc(z)}" aria-pressed="${on}" aria-label="Talla ${esc(z)} de ${esc(p.n)}">${esc(z)}</button>`}).join('')}
+      ${okSizes(p.s).length?'':'<span class="agotx">Agotado en la tienda</span>'}</div>
+    </div>`).join('')}</div>
+    <div class="abar"><button class="lq dk" data-lq data-save><span class="lq-t">Guardar cambios</span></button>
+    <button class="lq ol" data-lq data-reset><span class="lq-t">Volver a los valores de fábrica</span></button>
+    <span class="msg" data-msg hidden></span></div>`;
+  }
+  if(tab==='size'){
+    pane.innerHTML=`<p class="note" style="margin-bottom:18px">Esta es la lista general de tallas con la que trabajas. En la pestaña Jeans marcas cuáles tienes de cada pieza. Una talla nueva queda marcada en todos los jeans hasta que la desmarques.</p>
+    <div class="chips" data-chips>${CFG.sizes.map(s=>`<span class="chip" data-s="${esc(s)}">${esc(s)}<button class="gx xs" data-del aria-label="Quitar talla ${esc(s)}"><span class="gx-i"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path class="xa" d="M6 6l12 12"/><path class="xb" d="M18 6 6 18"/></svg></span></button></span>`).join('')}
+    <span class="addchip"><input class="inp mono" data-newsize placeholder="32" aria-label="Nueva talla" maxlength="6"><button class="lq" data-lq data-addsize style="min-height:42px;padding:0 18px"><span class="lq-t">Agregar</span></button></span></div>
+    <div class="abar"><button class="lq dk" data-lq data-save><span class="lq-t">Guardar cambios</span></button><span class="msg" data-msg hidden></span></div>`;
+  }
+  if(tab==='cont'){
+    pane.innerHTML=`<div class="frow"><label for="ph">Teléfono<span class="hint">Se muestra en la tienda y en el carrito.</span></label>
+     <input class="inp mono" id="ph" data-c="phone" value="${esc(CFG.phone)}" inputmode="tel"></div>
+    <div class="frow"><label for="cc">Código de país<span class="hint">Para el enlace de WhatsApp. Perú es 51.</span></label>
+     <input class="inp mono" id="cc" data-c="cc" value="${esc(CFG.cc)}" inputmode="numeric" maxlength="4"></div>
+    <div class="frow"><label for="ig">Instagram<span class="hint">Solo el usuario, sin arroba. Déjalo vacío para ocultar el enlace.</span></label>
+     <input class="inp" id="ig" data-c="ig" value="${esc(CFG.ig)}" placeholder="urbanfeat"></div>
+    <div class="frow"><label>Respaldo<span class="hint">Copia este texto para pasar tu configuración a otro dispositivo, o pega uno y aplícalo.</span></label>
+     <div><textarea class="inp" data-backup aria-label="Respaldo de la configuración">${esc(JSON.stringify({cfg:{phone:CFG.phone,cc:CFG.cc,ig:CFG.ig,sizes:CFG.sizes},prod:PROD.map(p=>({k:p.k,n:p.n,p:p.p,on:p.on,s:p.s}))}))}</textarea>
+     <div style="display:flex;gap:9px;margin-top:10px;flex-wrap:wrap"><button class="lq" data-lq data-copy style="min-height:44px;padding:0 20px"><span class="lq-t">Copiar</span></button>
+     <button class="lq ol" data-lq data-import style="min-height:44px;padding:0 20px"><span class="lq-t">Aplicar lo pegado</span></button></div></div></div>
+    <div class="abar"><button class="lq dk" data-lq data-save><span class="lq-t">Guardar cambios</span></button><span class="msg" data-msg hidden></span></div>`;
+  }
+  if(tab==='ord'){
+    const sum=orders.reduce((a,o)=>a+o.t,0);
+    pane.innerHTML=`<div class="stat">
+     <div><span>Pedidos enviados</span><b class="mono">${orders.length}</b></div>
+     <div><span>Suma de esos pedidos</span><b class="mono">${money(sum)}</b></div>
+     <div><span>Jeans en la tienda</span><b class="mono">${shown().length}</b></div></div>
+    <p class="note" style="margin-bottom:18px">Cada vez que alguien envía un pedido desde este navegador queda anotado aquí. No es un registro de ventas confirmadas.</p>
+    ${orders.length?orders.map((o,i)=>`<div class="ord" style="--i:${i}">
+      <div class="top"><span>${new Date(o.d).toLocaleString('es-PE',{dateStyle:'medium',timeStyle:'short'})}</span><span>${o.items.reduce((a,x)=>a+x.q,0)} piezas</span></div>
+      <ul>${o.items.map(x=>`<li>${esc(x.n||'')} · talla ${esc(x.s)} · x${x.q}</li>`).join('')}</ul>
+      <p class="tt mono">${money(o.t)}</p></div>`).join(''):'<div class="blank">Todavía no se ha enviado ningún pedido desde este navegador.</div>'}
+    ${orders.length?'<div class="abar"><button class="lq ol" data-lq data-clearord><span class="lq-t">Borrar el historial</span></button><span class="msg" data-msg hidden></span></div>':''}`;
+  }
+  lqInit(pane);
+}
+function okMsg(t){const m=$('[data-msg]',adminBox);if(!m)return;m.hidden=false;m.textContent=t||'Guardado';clearTimeout(m._t);m._t=setTimeout(()=>{m.hidden=true},2600)}
+function readProdInputs(){
+  $$('.arow',adminBox).forEach(r=>{
+    const p=PROD.find(x=>x.k===r.dataset.k);if(!p)return;
+    const n=$('[data-f=n]',r).value.trim(),v=parseFloat($('[data-f=p]',r).value);
+    if(n)p.n=n;if(!isNaN(v)&&v>=0)p.p=v;
+  });
+}
+function applyAll(){
+  saveCfg();paintContact();buildActors();paintCount();
+  if(view==='cart')renderCart();
+}
+adminBox.addEventListener('submit',e=>{
+  const f=e.target.closest('[data-login]');if(!f)return;
+  e.preventDefault();
+  const v=$('#pw',adminBox).value;
+  if(v===CFG0.pass){authed=true;sessionStorage.setItem('uf-auth','1');renderAdmin();toast('Bienvenido al panel')}
+  else{const g=$('.gate',adminBox);g.classList.remove('shake');void g.offsetWidth;g.classList.add('shake');$('[data-err]',adminBox).hidden=false;$('#pw',adminBox).select()}
+});
+adminBox.addEventListener('click',e=>{
+  const t=e.target.closest('[data-tab]');
+  if(t){tab=t.dataset.tab;$$('[data-tab]',adminBox).forEach(x=>x.setAttribute('aria-selected',String(x===t)));renderPane();moveMark();return}
+  if(e.target.closest('[data-logout]')){authed=false;sessionStorage.removeItem('uf-auth');renderAdmin();return}
+  const zb=e.target.closest('.szb');
+  if(zb){const row=zb.closest('.arow'),p=PROD.find(x=>x.k===row.dataset.k);if(!p)return;
+    const z=zb.dataset.sz,have=okSizes(p.s);
+    p.s=have.includes(z)?have.filter(x=>x!==z):CFG.sizes.filter(x=>have.includes(x)||x===z);
+    const on=p.s.includes(z);
+    zb.classList.toggle('on',on);zb.setAttribute('aria-pressed',String(on));
+    if(!RM)zb.animate([{transform:'scale(.84)'},{transform:'scale(1)'}],{duration:340,easing:'cubic-bezier(.34,1.56,.64,1)'});
+    const tag=$('.agotx',row);
+    if(!p.s.length&&!tag){const el=document.createElement('span');el.className='agotx';el.textContent='Agotado en la tienda';$('.szs',row).appendChild(el)}
+    if(p.s.length&&tag)tag.remove();
+    readProdInputs();applyAll();renderPanel();return}
+  const sw=e.target.closest('.sw');
+  if(sw){const row=sw.closest('.arow'),p=PROD.find(x=>x.k===row.dataset.k);
+    p.on=!p.on;sw.setAttribute('aria-checked',String(p.on));row.classList.toggle('off',!p.on);
+    sw.classList.add('pulse');setTimeout(()=>sw.classList.remove('pulse'),210);
+    readProdInputs();applyAll();return}
+  const mv=e.target.closest('[data-mv]');
+  if(mv){
+    readProdInputs();
+    const row=mv.closest('.arow'),i=PROD.findIndex(x=>x.k===row.dataset.k),j=i+ +mv.dataset.mv;
+    if(j<0||j>=PROD.length)return;
+    const box=$('[data-rows]',adminBox),first=new Map($$('.arow',box).map(r=>[r.dataset.k,r.getBoundingClientRect().top]));
+    PROD.splice(j,0,PROD.splice(i,1)[0]);
+    renderPane();applyAll();
+    const box2=$('[data-rows]',adminBox);
+    if(box2&&!RM)$$('.arow',box2).forEach(r=>{r.style.animation='none';
+      const f=first.get(r.dataset.k);if(f==null)return;
+      const d=f-r.getBoundingClientRect().top;
+      if(Math.abs(d)>1)r.animate([{transform:`translateY(${d}px)`},{transform:'none'}],{duration:520,easing:'cubic-bezier(.16,1,.3,1)'})});
+    const nb=$(`.arow[data-k="${row.dataset.k}"] [data-mv="${mv.dataset.mv}"]`,adminBox);if(nb)nb.focus({preventScroll:true});
+    return}
+  if(e.target.closest('[data-save]')){readProdInputs();
+    $$('[data-c]',adminBox).forEach(i=>{const k=i.dataset.c;CFG[k]=i.value.trim()});
+    if(!String(CFG.phone).replace(/\D/g,''))CFG.phone=CFG0.phone;
+    applyAll();okMsg('Cambios guardados');return}
+  if(e.target.closest('[data-reset]')){
+    CFG=Object.assign({},CFG0);CFG.sizes=CFG0.sizes.slice();
+    PROD=newProd();
+    applyAll();renderPane();okMsg('Todo volvió a los valores de fábrica');return}
+  const del=e.target.closest('[data-del]');
+  if(del){const chip=del.closest('.chip');
+    if(CFG.sizes.length<=1){toast('Deja al menos una talla');return}
+    CFG.sizes=CFG.sizes.filter(s=>s!==chip.dataset.s);
+    PROD.forEach(p=>{p.s=okSizes(p.s)});
+    const fin=()=>{saveCfg();renderPane();renderPanel()};
+    if(RM)fin();else{const a=chip.animate([{opacity:1,transform:'scale(1)'},{opacity:0,transform:'scale(.7)'}],{duration:240,fill:'forwards'});a.onfinish=fin}
+    return}
+  if(e.target.closest('[data-addsize]')){
+    const inp=$('[data-newsize]',adminBox),v=inp.value.trim();
+    if(!v)return inp.focus();
+    if(CFG.sizes.includes(v)){toast('Esa talla ya está');return}
+    CFG.sizes.push(v);PROD.forEach(p=>{p.s=okSizes(p.s).concat(v)});saveCfg();renderPane();renderPanel();
+    const ni=$('[data-newsize]',adminBox);if(ni)ni.focus();return}
+  if(e.target.closest('[data-copy]')){
+    const ta=$('[data-backup]',adminBox);
+    navigator.clipboard&&navigator.clipboard.writeText(ta.value).then(()=>toast('Configuración copiada'),()=>{ta.select();toast('Selecciona y copia el texto')});
+    return}
+  if(e.target.closest('[data-import]')){
+    try{
+      const o=JSON.parse($('[data-backup]',adminBox).value);
+      if(o.cfg)CFG=Object.assign({},CFG,o.cfg);
+      if(Array.isArray(o.prod)){
+        const by={};newProd().forEach(j=>by[j.k]=j);
+        const out=[];o.prod.forEach(s=>{const b=by[s.k];if(b&&!out.includes(b)){Object.assign(b,{n:String(s.n||b.n),p:Number(s.p)||b.p,on:s.on!==false,s:okSizes(s.s)});out.push(b)}});
+        JEANS.forEach(j=>{if(!out.includes(by[j.k]))out.push(by[j.k])});
+        PROD=out;
+      }
+      CFG.sizes=(CFG.sizes||CFG0.sizes).map(String);
+      applyAll();renderPane();okMsg('Configuración aplicada');
+    }catch(err){toast('Ese texto no se pudo leer')}
+    return}
+  if(e.target.closest('[data-clearord]')){orders=[];ls.set(K.ord,orders);renderPane();toast('Historial borrado');return}
+});
+addEventListener('resize',()=>{if(view==='admin')moveMark();if(det.classList.contains('on'))fitDet()});
+
+
+/* ======================================================================
+   MODO OSCURO · la tinta se come la página
+   El contorno es una mancha de 10 vértices suavizados con Bézier. Todos
+   los fotogramas tienen los mismos comandos, así el navegador puede
+   interpolar de un path a otro. Donde hay View Transitions, la mancha
+   recorta la captura nueva sobre la vieja: se ve la página teñirse de
+   verdad. Donde no las hay, la mancha es una capa que barre y luego se
+   desvanece.
+   ================================================================== */
+const TKEY='uf-theme-v1',NPT=10;
+let dark=ls.get(TKEY,false)===true,inking=false;
+
+function blob(cx,cy,r,wob,ph){
+  const pt=[];
+  for(let i=0;i<NPT;i++){
+    const a=i/NPT*Math.PI*2;
+    const k=1+wob*(Math.sin(a*3+ph)*.52+Math.sin(a*5-ph*1.6)*.31+Math.sin(a*2+ph*.7)*.17);
+    pt.push([cx+Math.cos(a)*r*k,cy+Math.sin(a)*r*k]);
+  }
+  const f=n=>n.toFixed(1);
+  let d='M'+f(pt[0][0])+' '+f(pt[0][1]);
+  for(let i=0;i<NPT;i++){
+    const p0=pt[(i-1+NPT)%NPT],p1=pt[i],p2=pt[(i+1)%NPT],p3=pt[(i+2)%NPT];
+    d+='C'+f(p1[0]+(p2[0]-p0[0])/6)+' '+f(p1[1]+(p2[1]-p0[1])/6)+','
+      +f(p2[0]-(p3[0]-p1[0])/6)+' '+f(p2[1]-(p3[1]-p1[1])/6)+','+f(p2[0])+' '+f(p2[1]);
+  }
+  return 'path("'+d+'Z")';
+}
+/* los fotogramas del derrame, del punto de clic hacia afuera */
+function spillFrames(cx,cy,R){
+  const out=[],n=7;
+  for(let i=0;i<=n;i++){
+    const t=i/n, e=1-Math.pow(1-t,2.3);
+    out.push(blob(cx,cy,Math.max(6,R*e),.055+.2*(1-t)*(1-t),t*2.6));
+  }
+  return out;
+}
+function paintTheme(on){
+  dark=on;
+  document.documentElement.classList.toggle('dark',on);
+  const mt=$('meta[name=theme-color]');if(mt)mt.content=on?'#101216':'#ffffff';
+  $$('[data-theme]').forEach(b=>b.setAttribute('aria-pressed',String(on)));
+  ls.set(TKEY,on);
+}
+function inkTheme(origin){
+  if(inking)return;
+  const on=!dark;
+  const r=origin&&origin.getBoundingClientRect?origin.getBoundingClientRect():null;
+  const cx=r?r.left+r.width/2:innerWidth-80, cy=r?r.top+r.height/2:46;
+  const R=Math.hypot(Math.max(cx,innerWidth-cx),Math.max(cy,innerHeight-cy))*1.24;
+  if(RM){paintTheme(on);return}
+  inking=true;
+  const frames=spillFrames(cx,cy,R);
+  const done=()=>{inking=false;document.documentElement.classList.remove('vt-dark','vt-light')};
+  document.documentElement.classList.add(on?'vt-dark':'vt-light');
+
+  if(document.startViewTransition){
+    let vt;
+    try{vt=document.startViewTransition(()=>paintTheme(on))}catch(e){paintTheme(on);done();return}
+    vt.ready.then(()=>{
+      document.documentElement.animate({clipPath:frames},
+        {duration:1150,easing:'linear',pseudoElement:'::view-transition-new(root)'});
+    }).catch(()=>{});
+    vt.finished.then(done,done);
+    return;
+  }
+  /* sin View Transitions: una capa de tinta barre y después se va */
+  const sp=document.createElement('div');
+  sp.className='spill';
+  sp.style.background=on?'#101216':'#ffffff';
+  sp.style.clipPath=frames[0];
+  document.body.appendChild(sp);
+  const a=sp.animate({clipPath:frames},{duration:1000,easing:'linear',fill:'forwards'});
+  a.onfinish=()=>{
+    paintTheme(on);
+    const f=sp.animate({opacity:[1,0]},{duration:420,easing:'cubic-bezier(.16,1,.3,1)',fill:'forwards'});
+    f.onfinish=()=>{sp.remove();done()};
+  };
+}
+paintTheme(dark);
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-theme]');
+  if(b){e.preventDefault();inkTheme(b)}
+},true);
+
+/* =========================== inicio =========================== */
+paintContact();paintCount();lqInit();buildActors();
+(function start(){
+  const h=location.hash.slice(1);
+  const v=Object.keys(VIEWS).find(k=>VIEWS[k]===h);
+  if(v&&v!=='shop')show(v);
+  const io=new IntersectionObserver(es=>{
+    if(es[0].isIntersecting){io.disconnect();
+      requestAnimationFrame(()=>requestAnimationFrame(()=>{target=0;cur=RM?0:-1.2;kick();if(!RM)play(true)}))}
+  },{threshold:0});
+  io.observe(stage);
+  const bens=$('.bens');
+  if(bens&&!RM){
+    const io2=new IntersectionObserver(es=>{if(es[0].isIntersecting){io2.disconnect();bens.classList.add('rv')}},{threshold:.18});
+    io2.observe(bens);
+  }
+})();
+addEventListener('hashchange',()=>{
+  const h=location.hash.slice(1);
+  const v=Object.keys(VIEWS).find(k=>VIEWS[k]===h);
+  if(v&&v!==view)show(v);
+});
+</script>
+</body></html>
